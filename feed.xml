@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>reenabits</title>
+    <link href="https://bluereena.github.io/reenabits/feed.xml" rel="self" />
+    <link href="https://bluereena.github.io/reenabits" />
+    <updated>2026-12-30T13:13:57+08:00</updated>
+    <author>
+        <name>reena</name>
+    </author>
+    <id>https://bluereena.github.io/reenabits</id>
+
+    <entry>
+        <title>北通斯巴达3手柄使用手册</title>
+        <author>
+            <name>reena</name>
+        </author>
+        <link href="https://bluereena.github.io/reenabits/bei-tong-si-ba-da-3shou-bing-shi-yong-shou-ce/"/>
+        <id>https://bluereena.github.io/reenabits/bei-tong-si-ba-da-3shou-bing-shi-yong-shou-ce/</id>
+            <category term="产品说明书"/>
+
+        <updated>2026-12-30T12:48:35+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    仅记录部分内容，可通过北通微信公众号获取产品说明书，或登录<a href="https://www.betop-cn.com/support" target="_blank">北通官网</a>查看产品百科，以获取更多信息。
+  </p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    仅记录部分内容，可通过北通微信公众号获取产品说明书，或登录<a href="https://www.betop-cn.com/support" target="_blank">北通官网</a>查看产品百科，以获取更多信息。
+  </p>
+
+
+  <p>
+    手柄键位介绍如下：
+  </p>
+
+    <figure class="post__image post__image--center">
+      <img loading="lazy" src="https://bluereena.github.io/reenabits/media/posts/2/mmexport7198112299e4c39185113722612f8483_1798604419589.jpeg" height="1717" width="1920" alt=""  sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexport7198112299e4c39185113722612f8483_1798604419589-xs.jpeg 640w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexport7198112299e4c39185113722612f8483_1798604419589-sm.jpeg 768w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexport7198112299e4c39185113722612f8483_1798604419589-md.jpeg 1024w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexport7198112299e4c39185113722612f8483_1798604419589-lg.jpeg 1366w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexport7198112299e4c39185113722612f8483_1798604419589-xl.jpeg 1600w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexport7198112299e4c39185113722612f8483_1798604419589-2xl.jpeg 1920w">
+      <figcaption>北通斯巴达3手柄键位</figcaption>
+    </figure>
+
+  <p>
+    开关机：
+  </p>
+
+  <ul>
+    <li>开机：短按LOGO键</li><li>关机：长按B+BACK返回键</li>
+  </ul>
+
+  <p>
+    连接电脑（三模）：
+  </p>
+
+  <ul>
+    <li>有线连接</li><li>无线2.4G接收器连接</li><li>蓝牙连接</li>
+  </ul>
+
+  <p>
+    手柄开机状态下，长按LOGO键3秒进行模式切换
+  </p>
+
+    <figure class="post__image post__image--center">
+      <img loading="lazy" src="https://bluereena.github.io/reenabits/media/posts/2/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435.jpeg" height="181" width="750" alt=""  sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-xs.jpeg 640w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-sm.jpeg 768w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-md.jpeg 1024w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-lg.jpeg 1366w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-xl.jpeg 1600w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-2xl.jpeg 1920w">
+      <figcaption>连接模式切换</figcaption>
+    </figure>
+
+  <p>
+    在<a href="https://www.betop-cn.com/support" target="_blank">北通官网</a>下载北通智控软件，可调整手柄自动休眠时间、震动反馈等。
+  </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
