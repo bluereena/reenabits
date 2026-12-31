@@ -3,7 +3,7 @@
     <title>reenabits</title>
     <link href="https://bluereena.github.io/reenabits/feed.xml" rel="self" />
     <link href="https://bluereena.github.io/reenabits" />
-    <updated>2026-12-31T11:57:19+08:00</updated>
+    <updated>2026-12-31T12:54:00+08:00</updated>
     <author>
         <name>reena</name>
     </author>
@@ -122,12 +122,12 @@
   </ul>
 
   <p>
-    手柄开机状态下，长按LOGO键3秒进行模式切换
+    手柄关机状态下，使用短按LOGO键开机会自动选择关机前使用的连接模式，使用组合键开机可以手动选择不同的连接模式，；开机状态下，长按LOGO键3秒进行连接模式切换
   </p>
 
     <figure class="post__image post__image--center">
       <img loading="lazy" src="https://bluereena.github.io/reenabits/media/posts/2/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435.jpeg" height="181" width="750" alt=""  sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-xs.jpeg 640w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-sm.jpeg 768w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-md.jpeg 1024w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-lg.jpeg 1366w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-xl.jpeg 1600w ,https://bluereena.github.io/reenabits/media/posts/2/responsive/mmexporta879cf32112e8988fff9da3112f6e5c4_1798605006435-2xl.jpeg 1920w">
-      <figcaption>连接模式切换</figcaption>
+      <figcaption>连接模式，其中Xinput蓝牙用于连接电脑，BFM蓝牙用于连接手机</figcaption>
     </figure>
 
   <p>
