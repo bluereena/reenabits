@@ -3,7 +3,7 @@
     <title>reenabits</title>
     <link href="https://bluereena.github.io/reenabits/feed.xml" rel="self" />
     <link href="https://bluereena.github.io/reenabits" />
-    <updated>2027-01-01T05:01:49+08:00</updated>
+    <updated>2027-01-01T05:13:21+08:00</updated>
     <author>
         <name>reena</name>
     </author>
@@ -121,15 +121,19 @@
   </p>
 
   <p>
-    使用无线/蓝牙连接方式时，开机状态下，长按LOGO键切换工作模式，根据该模式下是否配对过设备触发回连连接或者强制连接，可实现设备热切换；关机状态下，长按组合键开机，触发指定工作模式下的强制连接。
+    使用无线/蓝牙连接方式时，开机状态下，长按LOGO键切换工作模式，根据该模式下是否配对过设备触发回连连接或者强制连接，可实现设备热切换；关机状态下，长按组合键开机，触发指定工作模式下的强制连接，标准动作是只在有配对新设备的需求时才长按组合键开机。
   </p>
-
-  <p>
-    如果已经配对到PC A，则长按RB+LOGO键开机后只能：1.配对PC B，下次进入Xinput蓝牙模式时回连到B；2.不配对PC B，下次进入Xinput蓝牙模式只能触发强制连接。如果配对PC A，则会提示驱动程序错误，解决办法是删除A的配对信息、重启并重新配对。因此标准动作是只在有配对新设备的需求时才长按组合键开机。
-  </p>
+<pre class="line-numbers  language-none"><code>如果已经配对到PC A，则长按RB+LOGO键开机后只能：
+    1. 配对PC B，下次进入Xinput蓝牙模式时回连到B；
+    2. 不配对PC B，下次进入Xinput蓝牙模式时只能触发强制连接。
+因此如果想重新连接到PC A，只能重新配对，但是这会提示驱动程序错误，解决办法是删除A的配对信息、重启A后再重新配对。</code></pre>
 
   <p>
     在<a href="https://www.betop-cn.com/support" target="_blank">北通官网</a>下载北通智控软件，可调整手柄自动休眠时间、震动反馈等。
+  </p>
+
+  <p>
+    
   </p>
             ]]>
         </content>
